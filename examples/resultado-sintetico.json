@@ -1,0 +1,10 @@
+{
+  "contractVersion": "1.0",
+  "requestId": "exemplo-sintetico-001",
+  "status": "success",
+  "amount": {
+    "amount": "1234.56",
+    "currency": "BRL",
+    "scale": 2
+  }
+}

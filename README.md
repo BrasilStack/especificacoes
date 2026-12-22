@@ -14,3 +14,19 @@
 RFCs, contratos, ADRs e padrões de interoperabilidade.
 
 Projeto em planejamento; não utilizar como fonte oficial ou em produção.
+
+## Contratos em proposta
+
+- RFC: `docs/rfc/0001-contratos-fundamentais.md`
+- ADR de linguagem/distribuição: `docs/adr/0001-linguagem-e-distribuicao.md`
+- JSON Schema: `docs/schemas/resultado.v1.schema.json`
+- Exemplo sintético: `examples/resultado-sintetico.json`
+
+RFC e ADR aguardam revisão do mantenedor. Para validar o schema e os exemplos em ambiente local isolado:
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -r requirements-dev.txt
+python -m unittest discover -s tests -v
+```
